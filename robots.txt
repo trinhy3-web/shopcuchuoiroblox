@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# Khi đưa web lên GitHub Pages/Vercel, thay URL dưới bằng trang thật của bạn:
+# Sitemap: https://TEN-GITHUB.github.io/shopcuchuoi/sitemap.xml
+Sitemap: https://THAY-TEN-MIEN-GHI.github.io/shopcuchuoi/sitemap.xml

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Khi deploy GitHub Pages: thay TEN-GITHUB và đường dẫn cho khớp trang thật, rồi nộp file này trong Google Search Console > Sitemaps. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://THAY-TEN-GITHUB.github.io/shopcuchuoi/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <title>Shop Củ Chuối — Dịch vụ Roblox: Cày thuê Blox Fruits & King Legacy, Bán acc túi mù</title>
+  </url>
+</urlset>
